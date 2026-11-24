@@ -1,4 +1,4 @@
-<img src="images/mira.png" alt="Mira" width="120">
+<img src="https://raw.githubusercontent.com/wiki/El-Iguana/companion-assistant/images/mira.png" alt="Mira" width="120">
 
 **[Home](Home)**
 

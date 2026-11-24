@@ -1,4 +1,4 @@
-<p align="center"><img src="images/mira.png" alt="Mira, Cantinero's example bartender: a 3D avatar with short red hair and grey eyes, in a black top" width="300"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/El-Iguana/companion-assistant/images/mira.png" alt="Mira, Cantinero's example bartender: a 3D avatar with short red hair and grey eyes, in a black top" width="300"></p>
 
 <p align="center"><i>Pull up a stool. What'll it be?</i></p>
 

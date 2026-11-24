@@ -1,6 +1,6 @@
 # Meet Mira
 
-<img src="images/mira.png" alt="Mira" width="220" align="right">
+<img src="https://raw.githubusercontent.com/wiki/El-Iguana/companion-assistant/images/mira.png" alt="Mira" width="220" align="right">
 
 **Mira** is the bartender every new library starts with: a cheerful, witty digital assistant who plays your
 music.
